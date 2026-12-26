@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cong-cu-lam-sang-v160';
+const CACHE_NAME = 'cong-cu-lam-sang-v182';
 const ASSETS = [
   './',
   './index.html',
